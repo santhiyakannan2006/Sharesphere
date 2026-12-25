@@ -34,7 +34,7 @@ useEffect(() => {
   };
 
   fetchMyActivities();
-}, []);
+}, [localStorage.getItem("sharesphere-user-id")]);
 
   const summary = useMemo(() => [
     {

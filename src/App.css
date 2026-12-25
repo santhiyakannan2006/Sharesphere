@@ -465,10 +465,17 @@ body {
   cursor: pointer;
 }
 
+/* User Login Background */
+.login-page.user-login {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("/src/assets/user-login-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 
-
-
-/* 
+/*
 /* Dark Theme */
 
 .app.dark {
@@ -2273,6 +2280,16 @@ background: linear-gradient(135deg, #dceaff, #f5f8ff);
 
 .admin-login {
 background: linear-gradient(135deg, #17244e, #37306b);
+}
+
+/* Admin Login Background */
+.login-page.admin-login {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("/src/assets/admin-login-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .login-card {
